@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-marquee.svg?v=2" alt="Вайбкодер и AI-assisted разработка" width="100%">
+<img src="assets/header-marquee-v2.svg" alt="Вайбкодер и AI-assisted разработка" width="100%">
 
 # Дэвид Андреянов · David Andreyanov
 
