@@ -35,13 +35,13 @@
 
   <g clip-path="url(#clip)">
     <g>
-      <text x="1200" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4" textLength="2100" lengthAdjust="spacing">
+      <text x="1200" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4">
         Вайбкодер и AI-assisted разработка · от лендинга до полноценного продукта · медицина · право · контент · AI · Vibe-coder &amp; AI-assisted development · from landing page to full product
       </text>
-      <text x="3300" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4" textLength="2100" lengthAdjust="spacing">
+      <text x="3890" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4">
         Вайбкодер и AI-assisted разработка · от лендинга до полноценного продукта · медицина · право · контент · AI · Vibe-coder &amp; AI-assisted development · from landing page to full product
       </text>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2100 0" dur="26s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2690 0" dur="30s" repeatCount="indefinite"/>
     </g>
   </g>
 
