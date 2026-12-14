@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Вайбкодер и AI-assisted разработка">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241640"/>
+      <stop offset="45%" stop-color="#40286E"/>
+      <stop offset="100%" stop-color="#7448E8"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#E8DEFF"/>
+      <stop offset="55%" stop-color="#C9B8FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7448E8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D9CCFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7448E8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="120" rx="20"/>
+    </clipPath>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="120" rx="20" fill="url(#bg)"/>
+  <circle cx="120" cy="20" r="90" fill="#7448E8" opacity="0.18"/>
+  <circle cx="1080" cy="110" r="110" fill="#40286E" opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="1199" height="119" rx="19.5" fill="none" stroke="#8B6CF0" stroke-opacity="0.45"/>
+
+  <g clip-path="url(#clip)">
+    <g>
+      <text x="1200" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4" textLength="2100" lengthAdjust="spacing">
+        Вайбкодер и AI-assisted разработка · от лендинга до полноценного продукта · медицина · право · контент · AI · Vibe-coder &amp; AI-assisted development · from landing page to full product
+      </text>
+      <text x="3300" y="74" font-family="Manrope, Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="url(#text)" letter-spacing="0.4" textLength="2100" lengthAdjust="spacing">
+        Вайбкодер и AI-assisted разработка · от лендинга до полноценного продукта · медицина · право · контент · AI · Vibe-coder &amp; AI-assisted development · from landing page to full product
+      </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-2100 0" dur="26s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <rect x="0" y="114" width="1200" height="3" fill="url(#line)" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
