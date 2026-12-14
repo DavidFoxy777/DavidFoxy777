@@ -6,7 +6,7 @@
 
 Клиническая фармакология · педиатрия · косметология · AI-продукты · тексты · визуальный контент
 
-<a href="https://t.me/DrDavid_39"><picture><img src="https://img.shields.io/badge/Telegram-@DrDavid__39-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></picture></a>
+[![Telegram](https://img.shields.io/badge/Telegram-@DrDavid__39-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DrDavid_39)
 
 </div>
 
@@ -32,15 +32,13 @@
 
 ## Что я делаю
 
-| Направление | Проекты и задачи |
-|---|---|
-| Медицинские AI-продукты | LekFox — помощник врача для расчёта педиатрических дозировок |
-| Юридические системы | Legal Fox OS, «Архивариус Фокс» — рабочие инструменты для юристов |
-| Авторские проекты | «Теория Симуляции» — математическая модель, Telegram-бот и книга |
-| Контент и медиа | контент-завод с автопостингом по всем соцсетям, видео-реклама, буктрейлеры |
-| Для авторов | «Визуальный Автор» — сайт для писателей и работы с нейросетями, маскоты, обложки, реклама |
-| Боты и автоматизация | Telegram-бот «Блох НЕТ» — аффирмации, GigaChat, новости и продажа книги |
-| Визуальный контент | обложки книг, маскоты, иллюстрации, сайты для писателей |
+- Медицинские AI-продукты: LekFox, помощник врача для расчёта педиатрических дозировок.
+- Юридические системы: Legal Fox OS и «Архивариус Фокс», рабочие инструменты для юристов.
+- Авторские проекты: «Теория Симуляции», математическая модель, Telegram-бот и книга.
+- Контент и медиа: контент-завод с автопостингом по всем соцсетям, видео-реклама, буктрейлеры.
+- Для авторов: «Визуальный Автор», сайт для писателей и работы с нейросетями.
+- Боты и автоматизация: Telegram-бот «Блох НЕТ», аффирмации, GigaChat, новости и продажа книги.
+- Визуальный контент: обложки книг, маскоты, иллюстрации, сайты для писателей.
 
 ## Проекты
 
@@ -48,9 +46,12 @@
 
 AI-помощник врача для расчёта лекарственных дозировок в педиатрии. Учитывает возраст, массу тела, лекарственную форму и концентрацию, показывает формулу расчёта, промежуточные шаги и ссылки на официальные источники. Это инструмент поддержки решений врача, а не замена врачу.
 
-Статус: приватная разработка. Публичное демо появится по мере готовности.
+Статус: приватная разработка.
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></picture> <picture><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></picture> <picture><img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### Legal Fox OS
 
@@ -58,13 +59,19 @@ AI-помощник врача для расчёта лекарственных 
 
 Одна платформа, два продукта: универсальный Legal Fox OS и «Архивариус Фокс».
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&amp;logo=qt&amp;logoColor=white" alt="PyQt6"></picture> <picture><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></picture> <picture><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### Архивариус Фокс
 
 Рабочий архив юридического дела на платформе Legal Fox OS. Документы, связи между ними, хронология, противоречия, требования и доказательства собраны в одну карту. Помогает юристу видеть структуру дела и готовить позицию, а не теряться в папках.
 
-<picture><img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&amp;logo=qt&amp;logoColor=white" alt="PyQt6"></picture> <picture><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></picture> <picture><img src="https://img.shields.io/badge/Tesseract-5E5E5E?style=for-the-badge" alt="Tesseract"></picture> <picture><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama"></picture>
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Tesseract](https://img.shields.io/badge/Tesseract-5E5E5E?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### Теория Симуляции / Код Бога
 
@@ -78,7 +85,10 @@ AI-помощник врача для расчёта лекарственных 
 
 Книга пишется.
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></picture> <picture><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></picture> <picture><img src="https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&amp;logo=sber&amp;logoColor=white" alt="GigaChat"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![GigaChat](https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&logo=sber&logoColor=white)
 
 ### Визуальный Автор
 
@@ -86,7 +96,9 @@ AI-помощник врача для расчёта лекарственных 
 
 Статус: в разработке.
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask"></picture> <picture><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ### Контент-завод LekFox
 
@@ -98,7 +110,10 @@ AI-помощник врача для расчёта лекарственных 
 - публикация через Postiz с dry-run и подтверждением;
 - площадки: Telegram, Instagram, X, TikTok, VK, YouTube и другие.
 
-<picture><img src="https://img.shields.io/badge/Postiz-6C47FF?style=for-the-badge" alt="Postiz"></picture> <picture><img src="https://img.shields.io/badge/HyperFrames-000000?style=for-the-badge" alt="HyperFrames"></picture> <picture><img src="https://img.shields.io/badge/fal.ai-8B5CF6?style=for-the-badge" alt="fal.ai"></picture> <picture><img src="https://img.shields.io/badge/Nano%20Banana-FFD43B?style=for-the-badge&amp;logo=google&amp;logoColor=black" alt="Nano Banana"></picture>
+![Postiz](https://img.shields.io/badge/Postiz-6C47FF?style=for-the-badge)
+![HyperFrames](https://img.shields.io/badge/HyperFrames-000000?style=for-the-badge)
+![fal.ai](https://img.shields.io/badge/fal.ai-8B5CF6?style=for-the-badge)
+![Nano Banana](https://img.shields.io/badge/Nano%20Banana-FFD43B?style=for-the-badge&logo=google&logoColor=black)
 
 ### Telegram-бот «Блох НЕТ»
 
@@ -110,39 +125,63 @@ AI-помощник врача для расчёта лекарственных 
 - продажа книги: ссылки на маркетплейсы, заказ книги с автографом, оплата через ЮKassa и уведомления о заказах;
 - антиспам-защита канала и чата обсуждений: фильтр плохих слов и ссылок, белый список книжных тем, обход для админов.
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></picture> <picture><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></picture> <picture><img src="https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&amp;logo=sber&amp;logoColor=white" alt="GigaChat"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![GigaChat](https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&logo=sber&logoColor=white)
 
 ## Стек и инструменты
 
 ### Языки и веб
 
-<picture><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></picture> <picture><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"></picture> <picture><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5"></picture> <picture><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3"></picture> <picture><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></picture> <picture><img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&amp;logo=json&amp;logoColor=white" alt="JSON"></picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ### Данные и боты
 
-<picture><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></picture> <picture><img src="https://img.shields.io/badge/python--telegram--bot-2CA5E0?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="python-telegram-bot"></picture> <picture><img src="https://img.shields.io/badge/APScheduler-4B8BBE?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="APScheduler"></picture>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![python-telegram-bot](https://img.shields.io/badge/python--telegram--bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+![APScheduler](https://img.shields.io/badge/APScheduler-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
 
 ### Инструменты
 
-<picture><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"></picture> <picture><img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest"></picture> <picture><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&amp;logo=markdown&amp;logoColor=white" alt="Markdown"></picture>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ## AI-инструменты
 
 ### Разработка
 
-<picture><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white" alt="Claude"></picture> <picture><img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&amp;logo=cursor&amp;logoColor=white" alt="Cursor"></picture> <picture><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code"></picture> <picture><img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="Codex"></picture> <picture><img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge" alt="OpenCode"></picture>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge)
 
 ### Изображения и видео
 
-<picture><img src="https://img.shields.io/badge/Kling-000000?style=for-the-badge" alt="Kling"></picture> <picture><img src="https://img.shields.io/badge/Leonardo%20AI-000000?style=for-the-badge" alt="Leonardo AI"></picture> <picture><img src="https://img.shields.io/badge/Midjourney-000000?style=for-the-badge&amp;logo=midjourney&amp;logoColor=white" alt="Midjourney"></picture> <picture><img src="https://img.shields.io/badge/Nano%20Banana-FFD43B?style=for-the-badge&amp;logo=google&amp;logoColor=black" alt="Nano Banana"></picture>
+![Kling](https://img.shields.io/badge/Kling-000000?style=for-the-badge)
+![Leonardo AI](https://img.shields.io/badge/Leonardo%20AI-000000?style=for-the-badge)
+![Midjourney](https://img.shields.io/badge/Midjourney-000000?style=for-the-badge&logo=midjourney&logoColor=white)
+![Nano Banana](https://img.shields.io/badge/Nano%20Banana-FFD43B?style=for-the-badge&logo=google&logoColor=black)
 
 ### Текст и автоматизация
 
-<picture><img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&amp;logo=deepseek&amp;logoColor=white" alt="DeepSeek"></picture> <picture><img src="https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&amp;logo=sber&amp;logoColor=white" alt="GigaChat"></picture> <picture><img src="https://img.shields.io/badge/Yandex%20GPT-FF0000?style=for-the-badge&amp;logo=yandex&amp;logoColor=white" alt="Yandex GPT"></picture> <picture><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama"></picture>
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![GigaChat](https://img.shields.io/badge/GigaChat-00A651?style=for-the-badge&logo=sber&logoColor=white)
+![Yandex GPT](https://img.shields.io/badge/Yandex%20GPT-FF0000?style=for-the-badge&logo=yandex&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### Контент и публикация
 
-<picture><img src="https://img.shields.io/badge/Postiz-6C47FF?style=for-the-badge" alt="Postiz"></picture> <picture><img src="https://img.shields.io/badge/HyperFrames-000000?style=for-the-badge" alt="HyperFrames"></picture> <picture><img src="https://img.shields.io/badge/fal.ai-8B5CF6?style=for-the-badge" alt="fal.ai"></picture>
+![Postiz](https://img.shields.io/badge/Postiz-6C47FF?style=for-the-badge)
+![HyperFrames](https://img.shields.io/badge/HyperFrames-000000?style=for-the-badge)
+![fal.ai](https://img.shields.io/badge/fal.ai-8B5CF6?style=for-the-badge)
 
 ## Принципы
 
@@ -161,112 +200,15 @@ Telegram: [@DrDavid_39](https://t.me/DrDavid_39)
 
 ## English
 
-David Andreyanov is a pediatrician with 30 years of clinical experience, based in Kaliningrad.
+David Andreyanov is a pediatrician with 30 years of clinical experience, based in Kaliningrad. He builds practical AI products for physicians, lawyers and authors, and works in a vibe-coding format with AI tools.
 
-He also has a strong background in clinical pharmacology and cosmetology, and understands the daily needs of physicians, which is why he builds clear, practical products for them.
-
-He is a writer. His book «#David&Foxy. Сказка о возвращении души» (A Tale of the Soul's Return, Russian title) was published by Palmyra in 2025.
-
-He completed a presidential program in Management, Innovation Management and Marketing.
-
-David works in a vibe-coding format: he defines the product idea and the medical and user logic, and leads the technical implementation with AI tools, from websites and applications to content systems and bots.
-
-### Mission
-
-Make complex professional tasks clear through AI, reliable data and thoughtful design.
-
-### What I build
-
-| Area | Projects and work |
-|---|---|
-| Medical AI products | LekFox — a pediatric medication dosing assistant for physicians |
-| Legal systems | Legal Fox OS, Arkhivarius Fox — working tools for lawyers |
-| Author projects | Simulation Theory — a mathematical model, a Telegram bot and a book |
-| Content and media | content factory with autoposting across all social networks, video ads, book trailers |
-| For authors | Visual Author — a website for writers and work with neural networks |
-| Bots and automation | the Bloh NET Telegram bot — affirmations, GigaChat, news and book sales |
-| Visual content | book covers, mascots, illustrations, websites for writers |
-
-### Projects
-
-#### LekFox
-
-An AI assistant for pediatric medication dosing. It takes age, body weight, dosage form and concentration into account, and shows the calculation formula, intermediate steps and links to official sources. A decision-support tool for physicians, not a replacement for the doctor.
-
-Status: private development. A public demo will appear as soon as it is ready.
-
-#### Legal Fox OS
-
-A desktop legal platform for managing cases and documents. Import and OCR, automatic document classification, extraction of topics, roles, dates and claims, a case map and timeline, contradiction detection, evidence navigation, position coverage assessment and draft preparation. Runs locally; the LLM layer is optional.
-
-One platform, two products: the universal Legal Fox OS and Arkhivarius Fox.
-
-#### Arkhivarius Fox
-
-A working legal case archive built on the Legal Fox OS platform. Documents, links between them, chronology, contradictions, claims and evidence are gathered into one case map. It helps a lawyer see the structure of the case and prepare a position instead of getting lost in folders.
-
-#### Simulation Theory / God Code
-
-An original intellectual mathematical model that calculates a person's individual coordinates within the Simulation and builds a step-by-step development map. The God Code Telegram bot is built on it:
-
-- 5 interactive blocks, from the personal code and current state to probability branches, sprints and the Pi profile;
-- mathematical core: 8 clusters, binary, quantum and string simulations, 3D coordinates and the point of harmony;
-- personal 20-day AI plans with an honest fallback;
-- visual cards, charts, a spiral and a Pi dashboard;
-- the ORBI character and automated posting to a Telegram channel.
-
-The book is in progress.
-
-#### Visual Author
-
-A website project for writers and work with neural networks.
-
-Status: in development.
-
-#### LekFox content factory
-
-A system for producing and publishing medical content. It verifies a news item against primary sources, prepares text, illustration and video in parallel, and publishes on schedule.
-
-- fact-checking against WHO, FDA, EMA, Roszdravnadzor, EDE and PubMed;
-- agents: Content Writer, Image Generator, HyperFrames, Publisher;
-- brand frames, an image bank, a mascot and vertical videos with burned-in subtitles and local voiceover;
-- publishing through Postiz with dry-run and confirmation;
-- platforms: Telegram, Instagram, X, TikTok, VK, YouTube and others.
-
-#### Bloh NET Telegram bot
-
-A bot for writers and readers: it helps people return to creativity every day and buy the book directly in Telegram.
-
-- personal affirmations with configurable time and days of the week, a scheduler sends them automatically;
-- GigaChat AI: writing advice, ideas and book recommendations, with a daily request limit;
-- an RSS news centre: book news, inspiration, writing tips and project updates;
-- book sales: marketplace links, signed-copy orders, YooKassa payment and order notifications;
-- anti-spam protection for the channel and discussion chat: bad-word and link filtering, a book-topic whitelist and an admin bypass.
-
-### Principles
-
-1. Medical safety before speed. Reliability, verifiable sources and honest limitations are not negotiable.
-2. Transparency. Every number and claim should have a source.
-3. The user comes first. A product solves a real problem rather than demonstrating technology.
-4. AI assists; the professional decides.
-5. Applied results. A practical task is taken all the way to a working result with AI tools.
-6. Automation of routine. Repetitive content tasks are automated, so drafts, adaptation and publishing take less time.
-
-### Contact
+His book «#David&Foxy. Сказка о возвращении души» was published by Palmyra in 2025.
 
 Telegram: [@DrDavid_39](https://t.me/DrDavid_39)
 
-## Ссылки на проекты · Project links
+## Ссылки на проекты
 
-| Проект | Ссылка |
-|---|---|
-| LekFox | скоро |
-| Legal Fox OS | скоро |
-| «Архивариус Фокс» | скоро |
-| «Теория Симуляции» / «Код Бога» | скоро |
-| «Визуальный Автор» | скоро |
-| Контент-завод LekFox | скоро |
-| Telegram-бот «Блох НЕТ» | скоро |
+Публичные ссылки появятся после запуска проектов.
 
 ---
 
