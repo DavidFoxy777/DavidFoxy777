@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header-marquee.svg" alt="Вайбкодер и AI-assisted разработка" width="100%">
+
 # Дэвид Андреянов · David Andreyanov
 
 Врач-педиатр · 30 лет практики · автор и создатель цифровых продуктов
